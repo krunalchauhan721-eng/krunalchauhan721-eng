@@ -120,44 +120,44 @@
   ],
   "projects": [
     {
+      "name": "agentflow-studio",
+      "description": "Visual AI Agent & Workflow Automation Studio with multi-provider pipelines, live webhook simulator & run telemetry.",
+      "language": "TypeScript",
+      "language_color": "#FF8A3D",
+      "stars": 0,
+      "tech": ["nextdotjs", "react", "tailwindcss", "githubactions"],
+      "color": "#FF8A3D",
+      "url": "https://github.com/krunalchauhan721-eng/agentflow-studio"
+    },
+    {
       "name": "devmemory",
       "description": "Persistent local-first memory for AI coding agents — MCP server + CLI with SQLite FTS5 & secret redaction.",
       "language": "TypeScript",
-      "language_color": "#FF8A3D",
+      "language_color": "#FF9EB1",
       "stars": 2,
       "tech": ["sqlite", "nodedotjs", "anthropic", "github"],
-      "color": "#FF8A3D",
+      "color": "#FF9EB1",
       "url": "https://github.com/krunalchauhan721-eng/devmemory"
     },
     {
       "name": "universal-calling-agent-toolkit",
       "description": "Provider-neutral telephony adapters, audio pipeline, STT and RAG for AI calling agents.",
       "language": "Python",
-      "language_color": "#FF9EB1",
+      "language_color": "#8FD694",
       "stars": 2,
       "tech": ["typescript", "langchain", "fastapi", "docker"],
-      "color": "#FF9EB1",
+      "color": "#8FD694",
       "url": "https://github.com/krunalchauhan721-eng/universal-calling-agent-toolkit"
     },
     {
       "name": "krunal-portfolio",
       "description": "Personal portfolio built with React.js, TypeScript and 3D animations to showcase projects and skills.",
       "language": "React",
-      "language_color": "#8FD694",
+      "language_color": "#FFD45C",
       "stars": 2,
       "tech": ["typescript", "tailwindcss", "vite", "threedotjs"],
-      "color": "#8FD694",
-      "url": "https://github.com/krunalchauhan721-eng/krunal-portfolio"
-    },
-    {
-      "name": "shopledger-legacy-workshop",
-      "description": "Node.js & Express shop-orders backend refactored for reliable API workflows and automated order handling.",
-      "language": "JavaScript",
-      "language_color": "#FFD45C",
-      "stars": 0,
-      "tech": ["nodedotjs", "express", "mysql", "docker"],
       "color": "#FFD45C",
-      "url": "https://github.com/krunalchauhan721-eng/shopledger-legacy-workshop"
+      "url": "https://github.com/krunalchauhan721-eng/krunal-portfolio"
     }
   ],
   "links": [
