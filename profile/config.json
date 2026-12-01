@@ -1,0 +1,207 @@
+{
+  "_comment": "Krunal Chauhan GitHub Profile Configuration",
+  "is_sample_profile": false,
+  "name": "Krunal Chauhan",
+  "username": "krunalchauhan721-eng",
+  "avatar_file": "profile/avatar.jpg",
+  "status": "open to build",
+  "roles": [
+    "Full Stack Engineer",
+    "Laravel • React • Next.js",
+    "AI Agents & Automation",
+    "Cloud & Scalable APIs"
+  ],
+  "location": "Ahmedabad, Gujarat, India",
+  "college": "Full Stack Engineer @ Vnnovate Solutions",
+  "college_years": "Active",
+  "learning": "AI agents, automation workflows & cloud technologies",
+  "top_skills": [
+    "laravel",
+    "react",
+    "nextdotjs",
+    "typescript",
+    "php",
+    "python",
+    "nodedotjs",
+    "docker"
+  ],
+  "about_chat": [
+    {
+      "q": "Hey Krunal! What do you build?",
+      "a": "Full-stack web apps & AI-powered systems engineered for speed and scale."
+    },
+    {
+      "q": "What is your core tech stack?",
+      "a": "Laravel, React, Next.js, TypeScript, PHP, Python & modern cloud databases."
+    },
+    {
+      "q": "What are you exploring right now?",
+      "a": "Autonomous AI agents, workflow automation & production cloud architectures."
+    },
+    {
+      "q": "Where are you based & working?",
+      "a": "Ahmedabad, India — building scalable products at Vnnovate Solutions."
+    }
+  ],
+  "tech_rings": [
+    {
+      "title": "01 // LANGUAGES",
+      "color": "#FF8A3D",
+      "direction": 1,
+      "items": [
+        "php", "typescript", "javascript", "python", "go", "cplusplus",
+        "gnubash", "html5", "css", "graphql", "sqlite", "dart"
+      ]
+    },
+    {
+      "title": "02 // FRAMEWORKS & AI",
+      "color": "#FFD45C",
+      "direction": -1,
+      "items": [
+        "laravel", "react", "nextdotjs", "tailwindcss", "nodedotjs", "express",
+        "fastapi", "livewire", "inertia", "redux", "vite", "langchain"
+      ]
+    },
+    {
+      "title": "03 // CLOUD & DATA",
+      "color": "#8FD694",
+      "direction": 1,
+      "items": [
+        "docker", "kubernetes", "mysql", "postgresql", "redis", "mongodb",
+        "n8n", "git", "github", "linux", "googlecloud", "nginx"
+      ]
+    }
+  ],
+  "competitive": [
+    {
+      "platform": "LeetCode",
+      "slug": "leetcode",
+      "color": "#FF8A3D",
+      "badge": "DSA · Practice",
+      "count": "250+",
+      "metric": "Problems Solved",
+      "progress": 0.72,
+      "progress_label": "Arrays · Graphs · DP",
+      "url": "https://leetcode.com/u/krunalchauhan721-eng"
+    },
+    {
+      "platform": "CodeChef",
+      "slug": "codechef",
+      "color": "#FF9EB1",
+      "badge": "3★ · Contests",
+      "count": "1620",
+      "metric": "Contest Rating",
+      "progress": 0.68,
+      "progress_label": "Rated Starters",
+      "url": "https://www.codechef.com/users/krunalchauhan721"
+    },
+    {
+      "platform": "GeeksforGeeks",
+      "slug": "geeksforgeeks",
+      "color": "#8FD694",
+      "badge": "POTD · DSA",
+      "count": "300+",
+      "metric": "Coding Score 1100",
+      "progress": 0.74,
+      "progress_label": "90-Day Consistency",
+      "url": "https://www.geeksforgeeks.org/user/krunalchauhan721"
+    },
+    {
+      "platform": "HackerRank",
+      "slug": "hackerrank",
+      "color": "#FFD45C",
+      "badge": "5★ Gold",
+      "count": "5 Badges",
+      "metric": "PS · SQL · JS · Python",
+      "progress": 0.85,
+      "progress_label": "Problem Solving Gold",
+      "url": "https://www.hackerrank.com/profile/krunalchauhan721"
+    }
+  ],
+  "projects": [
+    {
+      "name": "devmemory",
+      "description": "Persistent local-first memory for AI coding agents — MCP server + CLI with SQLite FTS5 & secret redaction.",
+      "language": "TypeScript",
+      "language_color": "#FF8A3D",
+      "stars": 2,
+      "tech": ["sqlite", "nodedotjs", "anthropic", "github"],
+      "color": "#FF8A3D",
+      "url": "https://github.com/krunalchauhan721-eng/devmemory"
+    },
+    {
+      "name": "universal-calling-agent-toolkit",
+      "description": "Provider-neutral telephony adapters, audio pipeline, STT and RAG for AI calling agents.",
+      "language": "Python",
+      "language_color": "#FF9EB1",
+      "stars": 2,
+      "tech": ["typescript", "langchain", "fastapi", "docker"],
+      "color": "#FF9EB1",
+      "url": "https://github.com/krunalchauhan721-eng/universal-calling-agent-toolkit"
+    },
+    {
+      "name": "krunal-portfolio",
+      "description": "Personal portfolio built with React.js, TypeScript and 3D animations to showcase projects and skills.",
+      "language": "React",
+      "language_color": "#8FD694",
+      "stars": 2,
+      "tech": ["typescript", "tailwindcss", "vite", "threedotjs"],
+      "color": "#8FD694",
+      "url": "https://github.com/krunalchauhan721-eng/krunal-portfolio"
+    },
+    {
+      "name": "shopledger-legacy-workshop",
+      "description": "Node.js & Express shop-orders backend refactored for reliable API workflows and automated order handling.",
+      "language": "JavaScript",
+      "language_color": "#FFD45C",
+      "stars": 0,
+      "tech": ["nodedotjs", "express", "mysql", "docker"],
+      "color": "#FFD45C",
+      "url": "https://github.com/krunalchauhan721-eng/shopledger-legacy-workshop"
+    }
+  ],
+  "links": [
+    {
+      "label": "Email",
+      "slug": "gmail",
+      "color": "#FF8A3D",
+      "url": "mailto:krunalchauhan721@gmail.com"
+    },
+    {
+      "label": "LinkedIn",
+      "slug": "linkedin",
+      "color": "#FFD45C",
+      "url": "https://www.linkedin.com/in/krunal-chauhan-760106283"
+    },
+    {
+      "label": "GitHub",
+      "slug": "github",
+      "color": "#F3EEE6",
+      "url": "https://github.com/krunalchauhan721-eng"
+    },
+    {
+      "label": "LeetCode",
+      "slug": "leetcode",
+      "color": "#FF8A3D",
+      "url": "https://leetcode.com/u/krunalchauhan721-eng"
+    },
+    {
+      "label": "CodeChef",
+      "slug": "codechef",
+      "color": "#FF9EB1",
+      "url": "https://www.codechef.com/users/krunalchauhan721"
+    },
+    {
+      "label": "GFG",
+      "slug": "geeksforgeeks",
+      "color": "#8FD694",
+      "url": "https://www.geeksforgeeks.org/user/krunalchauhan721"
+    },
+    {
+      "label": "HackerRank",
+      "slug": "hackerrank",
+      "color": "#FFD45C",
+      "url": "https://www.hackerrank.com/profile/krunalchauhan721"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="172" height="68" viewBox="0 0 172 68" role="img">
+<style>
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 700;
+  src: url('data:font/woff;base64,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') format('woff');
+}
+svg { shape-rendering: geometricPrecision; text-rendering: geometricPrecision; }
+.reduced-only { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  .anim-only { display: none !important; }
+  .reduced-only { display: inline !important; }
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+        .ul-glow { animation: ulPulse 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+        @keyframes ulPulse {
+          0%, 100% { opacity: 0.55; transform: scaleX(0.75); }
+          50% { opacity: 1; transform: scaleX(1); }
+        }
+        
+</style>
+<defs>
+<linearGradient id="btn-glow-0" x1="0%" y1="0%" x2="100%" y2="0%">  <stop offset="0%" stop-color="#FF8A3D" stop-opacity="0.15"/>  <stop offset="50%" stop-color="#FF8A3D" stop-opacity="1"/>  <stop offset="100%" stop-color="#FF8A3D" stop-opacity="0.15"/></linearGradient>
+</defs>
+<rect x="0.75" y="0.75" width="170.50" height="66.50" rx="14" fill="#0F1012" stroke="#26292E" stroke-width="1.5"/>
+<a href="mailto:krunalchauhan721@gmail.com" target="_blank"><g transform="translate(51.4 20) scale(0.84)"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#FF8A3D"/></g><text x="79.40" y="35.50" font-family="'Bricolage Grotesque', sans-serif" font-weight="700" font-size="14.50" fill="#F3EEE6">Email</text><rect class="ul-glow" style="animation-delay:0.00s" x="22" y="55" width="128" height="3.5" rx="1.8" fill="url(#btn-glow-0)"/></a>
+</svg>

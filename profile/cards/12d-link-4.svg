@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="172" height="68" viewBox="0 0 172 68" role="img">
+<style>
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 700;
+  src: url('data:font/woff;base64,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') format('woff');
+}
+svg { shape-rendering: geometricPrecision; text-rendering: geometricPrecision; }
+.reduced-only { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  .anim-only { display: none !important; }
+  .reduced-only { display: inline !important; }
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+        .ul-glow { animation: ulPulse 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+        @keyframes ulPulse {
+          0%, 100% { opacity: 0.55; transform: scaleX(0.75); }
+          50% { opacity: 1; transform: scaleX(1); }
+        }
+        
+</style>
+<defs>
+<linearGradient id="btn-glow-3" x1="0%" y1="0%" x2="100%" y2="0%">  <stop offset="0%" stop-color="#FF8A3D" stop-opacity="0.15"/>  <stop offset="50%" stop-color="#FF8A3D" stop-opacity="1"/>  <stop offset="100%" stop-color="#FF8A3D" stop-opacity="0.15"/></linearGradient>
+</defs>
+<rect x="0.75" y="0.75" width="170.50" height="66.50" rx="14" fill="#0F1012" stroke="#26292E" stroke-width="1.5"/>
+<a href="https://leetcode.com/u/krunalchauhan721-eng" target="_blank"><g transform="translate(37.8 20) scale(0.84)"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z" fill="#FF8A3D"/></g><text x="65.82" y="35.50" font-family="'Bricolage Grotesque', sans-serif" font-weight="700" font-size="14.50" fill="#F3EEE6">LeetCode</text><rect class="ul-glow" style="animation-delay:0.90s" x="22" y="55" width="128" height="3.5" rx="1.8" fill="url(#btn-glow-3)"/></a>
+</svg>

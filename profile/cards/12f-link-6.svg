@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="172" height="68" viewBox="0 0 172 68" role="img">
+<style>
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 700;
+  src: url('data:font/woff;base64,d09GRgABAAAAAAVkAA8AAAAABuQAAQABAAAAAAAAAAAAAAAAAAAAAAAAAABHREVGAAAEfAAAABUAAAAWABEAAkdQT1MAAASUAAAAVQAAAHwr3SSXR1NVQgAABOwAAAApAAAAKrj6uPRPUy8yAAAByAAAAFEAAABgZsJXZFNUQVQAAAUYAAAASgAAAFZkxFO4Y21hcAAAAiwAAAA1AAAAPACBAFZnYXNwAAAEdAAAAAgAAAAIAAAAEGdseWYAAAJwAAAApAAAAKSA5NCnaGVhZAAAAVgAAAA2AAAANiQlvdJoaGVhAAABkAAAACAAAAAkBnAB5WhtdHgAAAIcAAAAEAAAABAImQDDbG9jYQAAAmQAAAAKAAAACgBmAFJtYXhwAAABsAAAABcAAAAgAAYALG5hbWUAAAMUAAABTAAAAs5LL2ihcG9zdAAABGAAAAATAAAAIP+fADIAAQAAAAEAQrR4zXJfDzz1AAMD6AAAAADbDUujAAAAAOc0LnYAMf/yApsCogABAAYAAgAAAAAAAHicY2BkYGBe9O8TAwPTRQZDBlmm2QxAERTAAgB0lgRaeJxjYGRgYGBh0GYA0QxQEgkAAAUGADMAeJxjYGFyZdrDwMrAwNTFFMHAwOANoRnjGIwYrYGi3GysLCxMDEwsQDlGBiTgGOITxLCAQYHBnXnRv08MDCwdjBNgaph4maYAKQUGXgDz/ArbAAAAApEASQJRAEkC0QAxAOYAAHicY2BgYGJgYGAGYhEgyQimWRg0gDQbkGYEyiowuP//D+QrMLj9////8f/dYFVAAACMwgjRAAAAAAAAAAAUAFIAUgAAAAEASQAAAjQClAAJAAAzESEVIRUhFSEVSQHr/qUBNv7KApR7rHb3AAABADH/8gKbAqIAKgAABSImJjU0PgIzMh4CFwcuAiMiBgYVFB4CMzI2NjcjNSERIzcjDgIBTlGBSytTelA8YkgpAogCJz8nNk0oFy5AKixBJwJ9AQtkAhIQNlUOS5VxU4FbMBw0SS4qKjYbMWVNO1U4Gx09L2j+qak8USp4nJWRTy8DURTFf29aUn83Nl12JURMOyWirJTERhCRdiEWo50WaQ1mKuHj+ByWPo2lT+DM6yuim8rLnTn3vHPPvTMXWOCVHCY/A7wrhtiwrGyIPQp8OJzjgE+H81TMlsNTNEzH4Wl88zbEBorG1RrDvOc57DHrLTpc+PE3cxS8osNL0pfYJ+aeZx65ocs1KSWqVBRVoXMxkd51e9+StkcoXcYdioulj0h4YGC5U8vdCres0574VB6x+ET5iu2QqmPCDmWdrnwzxYArfNuhLza0vj3dRapMbfdQU5al+jvJ6oTT1e19m0B9KjoBu5rvnCPOhMY9xh3Wvz0m/R8jfcN+R6KamDvxv2fo0lFVbJUJF2J9aooNHV+1EU9ssyZdtpWa8kDPDpf/nPlEfz21+lB5yU7zIkVTMdp9U6ht9xGwafXHdnf9rOYL+FNuF3icY2BmAIP/cxiMGLAAACqDAdEAAAEAAf//AA94nGNgZGBg4GGAAEYgZAKRAAEVABQAAAB4nGNgZGBg4GJQYTBiYHJx8wlh4MtJLMlj4GNgAYoz/P/PAJJnzE4tymPgALHAmIWBE8hjBGMmoAgHkJQB61Bh0AGymRng4P93sBoIRkCwCAAN3Qm+AAAAeJxjYGRgYOBiUGPQYGBycfMJYeDLSSzJY5BgYAGKM/z/zwAHAG2XBV0AAAB4nB2JQQqAMADD0goyEDyoZ1/gswbupuBg4Nt8nNsopIEgRGAAts4DX/fzqmqJOcmonClLmJGFnZbQxNyuzlqJ3V0R/MEPVvIHMAAA') format('woff');
+}
+svg { shape-rendering: geometricPrecision; text-rendering: geometricPrecision; }
+.reduced-only { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  .anim-only { display: none !important; }
+  .reduced-only { display: inline !important; }
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+        .ul-glow { animation: ulPulse 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+        @keyframes ulPulse {
+          0%, 100% { opacity: 0.55; transform: scaleX(0.75); }
+          50% { opacity: 1; transform: scaleX(1); }
+        }
+        
+</style>
+<defs>
+<linearGradient id="btn-glow-5" x1="0%" y1="0%" x2="100%" y2="0%">  <stop offset="0%" stop-color="#8FD694" stop-opacity="0.15"/>  <stop offset="50%" stop-color="#8FD694" stop-opacity="1"/>  <stop offset="100%" stop-color="#8FD694" stop-opacity="0.15"/></linearGradient>
+</defs>
+<rect x="0.75" y="0.75" width="170.50" height="66.50" rx="14" fill="#0F1012" stroke="#26292E" stroke-width="1.5"/>
+<a href="https://www.geeksforgeeks.org/user/krunalchauhan721" target="_blank"><g transform="translate(56.2 20) scale(0.84)"><path d="M21.45 14.315c-.143.28-.334.532-.565.745a3.691 3.691 0 0 1-1.104.695 4.51 4.51 0 0 1-3.116-.016 3.79 3.79 0 0 1-2.135-2.078 3.571 3.571 0 0 1-.13-.353h7.418a4.26 4.26 0 0 1-.368 1.008zm-11.99-.654a3.793 3.793 0 0 1-2.134 2.078 4.51 4.51 0 0 1-3.117.016 3.7 3.7 0 0 1-1.104-.695 2.652 2.652 0 0 1-.564-.745 4.221 4.221 0 0 1-.368-1.006H9.59c-.038.12-.08.238-.13.352zm14.501-1.758a3.849 3.849 0 0 0-.082-.475l-9.634-.008a3.932 3.932 0 0 1 1.143-2.348c.363-.35.79-.625 1.26-.809a3.97 3.97 0 0 1 4.484.957l1.521-1.49a5.7 5.7 0 0 0-1.922-1.357 6.283 6.283 0 0 0-2.544-.49 6.35 6.35 0 0 0-2.405.457 6.007 6.007 0 0 0-1.963 1.276 6.142 6.142 0 0 0-1.325 1.94 5.862 5.862 0 0 0-.466 1.864h-.063a5.857 5.857 0 0 0-.467-1.865 6.13 6.13 0 0 0-1.325-1.939A6 6 0 0 0 8.21 6.34a6.698 6.698 0 0 0-4.949.031A5.708 5.708 0 0 0 1.34 7.73l1.52 1.49a4.166 4.166 0 0 1 4.484-.958c.47.184.898.46 1.26.81.368.36.66.792.859 1.268.146.344.242.708.285 1.08l-9.635.008A4.714 4.714 0 0 0 0 12.457a6.493 6.493 0 0 0 .345 2.127 4.927 4.927 0 0 0 1.08 1.783c.528.56 1.17 1 1.88 1.293a6.454 6.454 0 0 0 2.504.457c.824.005 1.64-.15 2.404-.457a5.986 5.986 0 0 0 1.964-1.277 6.116 6.116 0 0 0 1.686-3.076h.273a6.13 6.13 0 0 0 1.686 3.077 5.99 5.99 0 0 0 1.964 1.276 6.345 6.345 0 0 0 2.405.457 6.45 6.45 0 0 0 2.502-.457 5.42 5.42 0 0 0 1.882-1.293 4.928 4.928 0 0 0 1.08-1.783A6.52 6.52 0 0 0 24 12.457a4.757 4.757 0 0 0-.039-.554z" fill="#8FD694"/></g><text x="84.25" y="35.50" font-family="'Bricolage Grotesque', sans-serif" font-weight="700" font-size="14.50" fill="#F3EEE6">GFG</text><rect class="ul-glow" style="animation-delay:1.50s" x="22" y="55" width="128" height="3.5" rx="1.8" fill="url(#btn-glow-5)"/></a>
+</svg>
