@@ -1318,22 +1318,22 @@ def render_header(data: dict[str, Any], icons: dict[str, Any], fonts: FontStore)
         }}
         @keyframes tileLoop {{
           0% {{ opacity: 0.92; transform: translate(var(--dx), var(--dy)) rotate(var(--r)) scale(0.55); }}
-          8% {{ opacity: 0.98; }}
-          20%, 29% {{ opacity: 1; transform: translate(0px, 0px) rotate(0deg) scale(1); }}
-          33%, 72% {{ opacity: 0; transform: translate(0px, 0px) rotate(0deg) scale(1); }}
-          77% {{ opacity: 1; transform: translate(0px, 0px) rotate(0deg) scale(1); }}
-          92%, 100% {{ opacity: 0.92; transform: translate(var(--dx), var(--dy)) rotate(var(--r)) scale(0.55); }}
+          6% {{ opacity: 0.98; }}
+          15%, 21% {{ opacity: 1; transform: translate(0px, 0px) rotate(0deg) scale(1); }}
+          24%, 78% {{ opacity: 0; transform: translate(0px, 0px) rotate(0deg) scale(1); }}
+          82% {{ opacity: 1; transform: translate(0px, 0px) rotate(0deg) scale(1); }}
+          94%, 100% {{ opacity: 0.92; transform: translate(var(--dx), var(--dy)) rotate(var(--r)) scale(0.55); }}
         }}
         @keyframes photoLoop {{
-          0%, 22% {{ opacity: 0; }}
-          30%, 74% {{ opacity: 1; }}
-          80%, 100% {{ opacity: 0; }}
+          0%, 16% {{ opacity: 0; }}
+          22%, 79% {{ opacity: 1; }}
+          84%, 100% {{ opacity: 0; }}
         }}
         @keyframes scanSweep {{
-          0%, 34% {{ opacity: 0; transform: translateX(0px) skewX(-18deg); }}
-          38% {{ opacity: 0.95; }}
-          52% {{ opacity: 0.95; transform: translateX(310px) skewX(-18deg); }}
-          56%, 100% {{ opacity: 0; transform: translateX(310px) skewX(-18deg); }}
+          0%, 26% {{ opacity: 0; transform: translateX(0px) skewX(-18deg); }}
+          30% {{ opacity: 0.95; }}
+          44% {{ opacity: 0.95; transform: translateX(310px) skewX(-18deg); }}
+          48%, 100% {{ opacity: 0; transform: translateX(310px) skewX(-18deg); }}
         }}
         """)
 
